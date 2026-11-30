@@ -138,8 +138,16 @@ def render_html(title: str, songs: list[dict], subtitle: str = "Zum Mitsingen") 
     e = html.escape
     toc_label = "Liederliste" if not any(s.get("kicker") for s in songs) else "Übersicht"
 
+    # Lieder werden für sich gezählt (Lied 1, Lied 2 …); Lesung/Gebet ohne Nummer.
+    lied_nr, n = {}, 0
+    for s in songs:
+        if (s.get("kicker") or "Lied") == "Lied":
+            n += 1
+            lied_nr[s["nr"]] = n
+
     def kick(s):
-        return f'{s.get("kicker") or "Lied"} {s["nr"]}'
+        k = s.get("kicker") or "Lied"
+        return f"{k} {lied_nr[s['nr']]}" if s["nr"] in lied_nr else k
 
     with open(FONT_FILE, "rb") as f:
         font = base64.b64encode(f.read()).decode("ascii")
