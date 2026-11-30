@@ -167,7 +167,7 @@ def render_html(title: str, songs: list[dict], subtitle: str = "Zum Mitsingen") 
         "<body>",
         SYMBOLS,
         "<main>",
-        f'<header id="top">{girlande_svg()}{baum_svg("baum")}',
+        f'<header id="top">{girlande_svg()}',
         f'<h1 class="script">{e(title)}</h1>',
         f'<p class="unter">{e(subtitle)}</p>',
         '<ol class="toc">',
