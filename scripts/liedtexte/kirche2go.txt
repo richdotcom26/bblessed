@@ -1,0 +1,189 @@
+// Kirche to go – Heiligabend. Quelle für public/kirche2go.html
+// Neu erzeugen: python scripts/liedtexte/text-to-html.py scripts/liedtexte/kirche2go.txt public/kirche2go.html
+// Format siehe Kopf von text-to-html.py.
+
+# Kirche to go
+> Heiligabend · Zum Mitfeiern
+
+## Lied | Mach die Türen auf
+1.
+Eine Tür, eine Tür tut sich auf für mich
+Und das Licht, und das Licht, das grüßt dich und mich
+
+Refrain:
+Macht die Türen auf, macht die Herzen weit,
+und verschließt euch nicht es ist Weihnachtszeit
+
+2.
+Jesus kommt, Jesus kommt, lädt zum Frieden ein.
+Lass den Streit, lass den Streit, es darf Weihnacht sein.
+
+[Refrain]
+
+3.
+In die Welt, in die Welt, ruft es laut hinaus:
+Gott zieht ein, Gott zieht ein, baut sich hier ein Haus
+
+[Refrain]
+
+4.
+Tritt herein, Tritt herein, schau das Wunder an,
+wie ein Kind, wie ein Kind uns verwandeln kann
+
+[Refrain]
+
+## Lied | Wir sagen euch an den lieben Advent
+
+1. Strophe
+Wir sagen euch an den lieben Advent.
+Sehet, die erste Kerze brennt.
+Wir sagen euch an eine heilige Zeit.
+Machet dem Herrn die Wege bereit.
+Freut euch, ihr Christen, freuet euch sehr! Schon ist nahe der Herr. 
+
+
+2. Strophe
+Wir sagen euch an den lieben Advent.
+Sehet, die zweite Kerze brennt.
+So nehmet euch eins um das andere an,
+wie auch der Herr an uns getan.
+Freut euch, ihr Christen, freuet euch sehr! Schon ist nahe der Herr. 
+
+
+3. Strophe
+Wir sagen euch an den lieben Advent.
+Sehet, die dritte Kerze brennt.
+Nun tragt eurer Güte hellen Schein
+weit in die dunkle Welt hinein.
+Freut euch, ihr Christen, freuet euch sehr! Schon ist nahe der Herr. 
+
+
+4. Strophe
+Wir sagen euch an den lieben Advent.
+Sehet, die vierte Kerze brennt.
+Gott selber wird kommen, er zögert nicht.
+Auf, auf, ihr Herzen, und werdet licht.
+Freut euch, ihr Christen, freuet euch sehr! Schon ist nahe der Herr. 
+
+
+## Lesung | Lukas 2,1–20
+// Lutherbibel 1912 (gemeinfrei). Andere Übersetzung? Einfach hier ersetzen.
+^1 Es begab sich aber zu der Zeit, dass ein Gebot von dem Kaiser Augustus ausging, dass alle Welt geschätzt würde.
+^2 Und diese Schätzung war die allererste und geschah zur Zeit, da Cyrenius Landpfleger in Syrien war.
+^3 Und jedermann ging, dass er sich schätzen ließe, ein jeglicher in seine Stadt.
+^4 Da machte sich auf auch Joseph aus Galiläa, aus der Stadt Nazareth, in das jüdische Land zur Stadt Davids, die da heißt Bethlehem, darum dass er von dem Hause und Geschlechte Davids war,
+^5 auf dass er sich schätzen ließe mit Maria, seinem vertrauten Weibe, die war schwanger.
+^6 Und als sie daselbst waren, kam die Zeit, dass sie gebären sollte.
+^7 Und sie gebar ihren ersten Sohn und wickelte ihn in Windeln und legte ihn in eine Krippe; denn sie hatten sonst keinen Raum in der Herberge.
+
+^8 Und es waren Hirten in derselben Gegend auf dem Felde bei den Hürden, die hüteten des Nachts ihre Herde.
+^9 Und siehe, des Herrn Engel trat zu ihnen, und die Klarheit des Herrn leuchtete um sie; und sie fürchteten sich sehr.
+^10 Und der Engel sprach zu ihnen: Fürchtet euch nicht! Siehe, ich verkündige euch große Freude, die allem Volk widerfahren wird;
+^11 denn euch ist heute der Heiland geboren, welcher ist Christus, der Herr, in der Stadt Davids.
+^12 Und das habt zum Zeichen: Ihr werdet finden das Kind in Windeln gewickelt und in einer Krippe liegen.
+^13 Und alsbald war da bei dem Engel die Menge der himmlischen Heerscharen, die lobten Gott und sprachen:
+^14 Ehre sei Gott in der Höhe und Friede auf Erden und den Menschen ein Wohlgefallen.
+
+^15 Und da die Engel von ihnen gen Himmel fuhren, sprachen die Hirten untereinander: Lasst uns nun gehen gen Bethlehem und die Geschichte sehen, die da geschehen ist, die uns der Herr kundgetan hat.
+^16 Und sie kamen eilend und fanden beide, Maria und Joseph, dazu das Kind in der Krippe liegen.
+^17 Da sie es aber gesehen hatten, breiteten sie das Wort aus, welches zu ihnen von diesem Kinde gesagt war.
+^18 Und alle, vor die es kam, wunderten sich der Rede, die ihnen die Hirten gesagt hatten.
+^19 Maria aber behielt alle diese Worte und bewegte sie in ihrem Herzen.
+^20 Und die Hirten kehrten wieder um, priesen und lobten Gott um alles, was sie gesehen und gehört hatten, wie denn zu ihnen gesagt war.
+
+## Lied | Stern über Bethlehem
+1. Strophe
+Stern über Bethlehem, zeig uns den Weg,
+führ uns zur Krippe hin, zeig wo sie steht.
+Leuchte du uns voran, bis wir dort sind,
+Stern über Bethlehem, führ uns zum Kind. 
+
+
+2. Strophe
+Stern über Bethlehem, bleibe nicht stehen,
+du sollst den steilen Pfad vor uns hergehen.
+Führ uns zum Stall und zu Esel und Rind,
+Stern über Bethlehem, führ uns zum Kind. 
+
+
+3. Strophe
+Stern über Bethlehem, nun bleibst du stehen
+und lässt uns alle das Wunder hier sehn,
+das da geschehen, was niemand gedacht,
+Stern über Bethlehem, in dieser Nacht. 
+
+
+4. Strophe
+Stern über Bethlehem, wir sind am Ziel,
+denn dieser arme Stall birgt doch so viel.
+Du hast uns hergeführt, wir danken dir,
+Stern über Bethlehem, wir bleiben hier. 
+
+
+5. Strophe
+Stern über Bethlehem, kehrn wir zurück,
+steht doch dein heller Schein in unserm Blick.
+Und was uns froh gemacht, teilen wir aus,
+Stern über Bethlehem, schein auch zuhaus. 
+
+
+## Gebet | Fürbitten & Vaterunser
+Gott sei Dank –
+dass du dich klein machst, auf dass wir dich finden können.
+Gott sei Dank –
+dass du in unruhigen Zeiten zur Besinnung ermahnst.
+Gott sei Dank –
+dass es diese Orte der Zusammenkunft gibt,
+wo Menschen Menschen treffen.
+
+Guter Gott –
+sei du jetzt bei den Menschen, die heute arbeiten müssen,
+die in Krankenhäusern und Altenheimen ihren Dienst versehen.
+Guter Gott –
+sei du bei den Einsamen und Verzagten,
+hilf ihnen, dass sie den Weg zurück in die Gemeinschaft finden,
+und uns, ihnen die Türen zu öffnen.
+
+Mein Gott –
+hilf uns, den Irrsinn dieser Welt in den Griff zu kriegen.
+Mein Gott –
+hilf uns, dass wir es nicht aus den Augen verlieren,
+dass wir eine gerechtere Welt bauen sollen.
+Mein Gott –
+danke, dass du das bist – mein Gott!
+
+Und all das, was uns noch auf dem Herzen liegt, bringen wir vor Gott
+mit den Worten, die Jesus uns selber gelehrt hat:
+
+Vater unser im Himmel,
+geheiligt werde dein Name.
+Dein Reich komme.
+Dein Wille geschehe,
+wie im Himmel, so auf Erden.
+Unser tägliches Brot gib uns heute.
+Und vergib uns unsere Schuld,
+wie auch wir vergeben unseren Schuldigern.
+Und führe uns nicht in Versuchung,
+sondern erlöse uns von dem Bösen.
+Denn dein ist das Reich und die Kraft
+und die Herrlichkeit in Ewigkeit.
+Amen.
+
+## Lied | O du fröhliche
+1.
+O du fröhliche, o du selige,
+gnadenbringende Weihnachtszeit!
+Welt ging verloren, Christ ist geboren:
+Freue, freue dich, o Christenheit!
+
+2.
+O du fröhliche, o du selige,
+gnadenbringende Weihnachtszeit!
+Christ ist erschienen, uns zu versühnen:
+Freue, freue dich, o Christenheit!
+
+3.
+O du fröhliche, o du selige,
+gnadenbringende Weihnachtszeit!
+Himmlische Heere jauchzen dir Ehre:
+Freue, freue dich, o Christenheit!
