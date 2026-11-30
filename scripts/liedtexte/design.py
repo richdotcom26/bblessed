@@ -39,8 +39,7 @@ h1{font-size:2.9em;line-height:1.05;margin:.4rem 0 .2rem;color:#b3261e}
 .bar button:disabled{opacity:.3}
 .deko{display:block;width:100%;max-width:22rem;height:auto;margin:2.5rem auto .5rem}
 section{scroll-margin-top:4rem}
-h2{font-size:2.3em;line-height:1.1;margin:0 0 1rem;color:#1f6b3d;text-align:center}
-h2 .nr{font-family:system-ui,sans-serif;font-size:.45em;vertical-align:.35em;margin-right:.35em}
+h2{font-size:2.3em;line-height:1.1;margin:0 0 1rem;color:#1f6b3d}
 .b{display:flex;gap:.6rem;margin:0 0 1.2rem}
 .l{flex:0 0 1.6em;color:#1f6b3d;font-weight:700}
 .b p{margin:0;padding-left:1.2em;text-indent:-1.2em}
@@ -53,7 +52,7 @@ h2 .nr{font-family:system-ui,sans-serif;font-size:.45em;vertical-align:.35em;mar
 footer{text-align:center;margin-top:3rem}
 footer p{font-size:2.4em;color:#b3261e;margin:.2rem 0 0}
 footer svg{width:4.5rem;height:auto}
-.kicker{margin:0;text-align:center;font-size:.7em;letter-spacing:.25em;text-transform:uppercase;color:#b3261e;font-weight:700}
+.kicker{margin:0;font-size:.7em;letter-spacing:.25em;text-transform:uppercase;color:#b3261e;font-weight:700}
 .tk{display:block;font-size:.68em;letter-spacing:.15em;text-transform:uppercase;color:#1f6b3d;font-weight:700}
 sup{font-size:.6em;color:#b3261e;font-weight:700;margin-right:.15em}
 """
@@ -140,7 +139,7 @@ def render_html(title: str, songs: list[dict], subtitle: str = "Zum Mitsingen") 
     toc_label = "Liederliste" if not any(s.get("kicker") for s in songs) else "Übersicht"
 
     def kick(s):
-        return f'<small class="tk">{e(s["kicker"])}</small>' if s.get("kicker") else ""
+        return f'{s.get("kicker") or "Lied"} {s["nr"]}'
 
     with open(FONT_FILE, "rb") as f:
         font = base64.b64encode(f.read()).decode("ascii")
@@ -168,16 +167,15 @@ def render_html(title: str, songs: list[dict], subtitle: str = "Zum Mitsingen") 
     for k, s in enumerate(songs):
         c = BAUBLES[k % len(BAUBLES)]
         out.append(f'<li><a href="#lied-{s["nr"]}"><svg style="color:{c}"><use href="#kugel"/></svg>'
-                   f'<span class="nr">{s["nr"]}</span><span>{kick(s)}{e(s["title"])}</span></a></li>')
+                   f'<span><small class="tk">{e(kick(s))}</small>{e(s["title"])}</span></a></li>')
     out += ["</ol>", "</header>",
             '<div class="bar"><button id="dn" type="button" aria-label="Schrift kleiner">A−</button>'
             '<button id="up" type="button" aria-label="Schrift größer">A+</button></div>']
     for k, s in enumerate(songs):
         out.append(f'<section id="lied-{s["nr"]}">')
         out.append(deko_svg(k))
-        if s.get("kicker"):
-            out.append(f'<p class="kicker">{e(s["kicker"])}</p>')
-        out.append(f'<h2 class="script"><span class="nr">{s["nr"]}.</span>{e(s["title"])}</h2>')
+        out.append(f'<p class="kicker">{e(kick(s))}</p>')
+        out.append(f'<h2 class="script">{e(s["title"])}</h2>')
         for b in s["blocks"]:
             if b.get("repeat"):
                 out.append('<p class="rep">↻ Refrain</p>')
