@@ -1,7 +1,7 @@
 """Liedblatt (Word-docx) -> eigenstaendige, neutrale Mitsing-Seite (eine HTML-Datei).
 
 Aufruf:
-    python scripts/liedtexte/docx-to-html.py "<pfad>/Kinderlieder.docx" public/2026-kinderlieder.html
+    python scripts/liedtexte/docx-to-html.py "<pfad>/Kinderlieder.docx" public/2026-kinderlieder.html ["Seitentitel"]
 
 Erkennung:
   - Ein Lied beginnt mit einer Absatzzeile "N.<Tab>Titel", deren Titel in TITLES steht
@@ -81,7 +81,7 @@ def clean(line: str) -> str:
     return re.sub(r" {2,}", " ", line).strip()
 
 
-def main(src: str, dst: str):
+def main(src: str, dst: str, title: str = PAGE_TITLE):
     with zipfile.ZipFile(src) as z:
         xml = z.read("word/document.xml").decode("utf-8")
 
@@ -149,7 +149,7 @@ def main(src: str, dst: str):
         result.append({"nr": n, "title": TITLES[n], "blocks": blocks})
 
     with open(dst, "w", encoding="utf-8", newline="\n") as f:
-        f.write(render_html(PAGE_TITLE, result))
+        f.write(render_html(title, result))
 
     # Nur Struktur ausgeben (Kontrolle), keine Texte.
     for s in result:
@@ -158,4 +158,4 @@ def main(src: str, dst: str):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(*sys.argv[1:4])
